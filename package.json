@@ -1,0 +1,16 @@
+{
+  "name": "finscope-backend",
+  "version": "1.0.0",
+  "description": "Finance data processing and access control backend assignment",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/reset-data.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
